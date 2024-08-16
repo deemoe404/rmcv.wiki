@@ -12,7 +12,7 @@
 
 ```C++
 rm::daheng camera;
-bool status = camera.init("KE0210010004", true, 5000, 1.0f);
+bool status = camera.initialize("KE0210010004", true, 5000, 1.0f);
 
 while (status)
 {
