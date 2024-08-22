@@ -63,7 +63,7 @@ git push origin feature/your-feature-name
 3. Commit & Push Your Changes
    - 导航至 **`Git`** > **`Commit...`**。
    - 选择你要提交的更改。
-   - 输入提交信息，例如 "Add feature to allow users to login via OAuth"。
+   - 输入提交信息，例如 "Add feature to allow ..."。
    - 点击 **`Commit`** 按钮完成提交。
    - 导航至 **`Git`** > **`Push`**。
    - 确认推送的分支，然后点击 **`Push`** 按钮将更改推送到远程仓库。
