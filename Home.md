@@ -3,44 +3,56 @@
 ## Deployment
 
 ## Contribution
-### rmcv-git文档
-rmcv-git文档是电科中山rb战队视觉自瞄代码仓库的git使用指南及管理规范文档。
 
-***在该文档中，可以了解到项目的git分支管理，以及如何使用git快速参与到项目的建设。***
+我们对所有有意愿提供帮助的你表示感谢！但目前由于人手不足，我们仅接受来自项目合作者的代码提交或来自外部的 `issues`。若您为合作者之一，请在提交修改时遵守以下步骤和规范。
 
-在rmcv项目中，我们目前将整个项目划分为master，development两个分支。
+> 关于在 Visual Studio Code 和 CLion 中的 `git` 集成的详细说明，请参阅它们相对应的官方文档：
+> - [Introduction to Git in VS Code](https://code.visualstudio.com/docs/sourcecontrol/overview)
+> - [clion/using-git-integration](https://www.jetbrains.com/help/clion/using-git-integration.html)
 
-|     分支      |     作用     |
-| :---------: | :--------: |
-|   master    | 比赛时使用的稳定分支 |
-| development |  开发使用的分支   |
+### 1. Clone the Repository
 
-我们会介绍怎样在常用的工具中进行简单的git版本管理，可以在这部分学到如何对项目进行拉取，保存，推送，回退。
+若您为合作者之一，您可以直接将仓库 `clone` 至本地而无需进行 `fork` 操作。
 
-***请务必注意，在使用git版本管理之前先下载git，并按照指引绑定github账户！***
+**Using `git` Bash**
 
-#### 准备工作
-vscode
-参考链接：
+```bash
+git clone https://github.com/deemoe404/rmcv.git
+```
 
-[Introduction to Git in Visual Studio Code](https://code.visualstudio.com/docs/sourcecontrol/intro-to-git)
+**Using VS Code**
 
-[Visual Studio Code 中的 Git 简介_Vscode中文网 (github.net.cn)](https://vscode.github.net.cn/docs/sourcecontrol/intro-to-git#google_vignette)
+1. 使用快捷键 **\`Ctrl + Shift + P\`** 打开 command palette（在 macOS 上为 **\`Cmd + Shift + P\`**）
+2. 输入命令 `Git: Clone` 并粘贴本仓库的地址 `https://github.com/deemoe404/rmcv.git`
 
-在vscode中，git工具就在左边的工具栏中.当你把项目git clone到本地后，点击左边的git管理工具就可以在vscode中进行git管理了
+**Using Clion**
 
-clion
-todo
+1. 在 Clion 窗口中，导航至 **\`File\`** > **\`New Project from Version Control\`**
+2. 在新打开的窗口中选择 **\`Git\`** 并粘贴本仓库的地址 `https://github.com/deemoe404/rmcv.git`
 
-git-bash
-todo
+### 2. Create a Branch
 
-#### 拉取
-拉取是指将本地的项目与云端选定分支的最新版本的项目***保存到本地***进行合并。该步骤在每一次工作前都应操作一遍，以保证修改的项目为最新版。而在合并过程中，会出现云端与本地项目冲突的情况，此时需要开发者手动选择合并内容。
+由于同时对项目做出修改的合作者数量可能不止一位，通过创建分支来将您的修改与其他合作者隔离开来永远不会显得多余。此外，对于每个新创建的分支，请尽可能保证它们的命名唯一。
 
+> 本仓库推荐的命名方式为 **"branch_type/description"**，例如：
+> - 新增功能：**\`feature/end-to-end-model\`**
+> - 漏洞修复：**\`fix/#1145\`**
+> - 文档调整：**\`docs/short-description\`**
 
-#### 保存
+此外，新的分支应该从 `development` 创建，而非 `master`。
 
-#### 推送
+**Using `git` Bash**
 
-#### 回退
+```bash
+git clone https://github.com/deemoe404/rmcv.git
+```
+
+**Using VS Code**
+
+**Using Clion**
+
+### 3. Commit & Push Your Changes
+
+### 4. Create a Pull Request (PR)
+
+### 5. Merge and Release
