@@ -10,7 +10,7 @@
 > - [Introduction to Git in VS Code](https://code.visualstudio.com/docs/sourcecontrol/overview)
 > - [clion/using-git-integration](https://www.jetbrains.com/help/clion/using-git-integration.html)
 
-### 1. Clone the Repository
+### Clone the Repository
 
 若您为合作者之一，您可以直接将仓库 `clone` 至本地而无需进行 `fork` 操作。
 
@@ -30,7 +30,7 @@ git clone https://github.com/deemoe404/rmcv.git
 1. 在 Clion 窗口中，导航至 **\`File\`** > **\`New Project from Version Control\`**
 2. 在新打开的窗口中选择 **\`Git\`** 并粘贴本仓库的地址 `https://github.com/deemoe404/rmcv.git`
 
-### 2. Create a Branch
+### Create a Branch
 
 由于同时对项目做出修改的合作者数量可能不止一位，通过创建分支来将您的修改与其他合作者隔离开来永远不会显得多余。此外，对于每个新创建的分支，请尽可能保证它们的命名唯一。
 
@@ -51,8 +51,8 @@ git clone https://github.com/deemoe404/rmcv.git
 
 **Using Clion**
 
-### 3. Commit & Push Your Changes
+### Commit & Push Your Changes
 
-### 4. Create a Pull Request (PR)
+### Create a Pull Request (PR)
 
-### 5. Merge and Release
+### Merge and Release
