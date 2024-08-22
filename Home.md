@@ -2,7 +2,7 @@
 
 ## Deployment
 
-## 🚀 Contribution
+## Contribution
 
 > 我们对所有有意愿提供帮助的你表示感谢！但目前由于人手不足，我们仅接受来自项目合作者的代码提交或来自外部的 `issues`。
 
