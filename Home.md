@@ -45,9 +45,23 @@ git push origin feature/your-feature-name
 
 ### VS Code
 
-1. 使用快捷键 **\`Ctrl + Shift + P\`** 打开 command palette（在 macOS 上为 **\`Cmd + Shift + P\`**）
+1. Clone the Repository
+    - 使用快捷键 **\`Ctrl + Shift + P\`** 打开 command palette（在 macOS 上为 **\`Cmd + Shift + P\`**）
+    - 输入命令 `Git: Clone` 并粘贴本仓库的地址 `https://github.com/deemoe404/rmcv.git`
 
-2. 输入命令 `Git: Clone` 并粘贴本仓库的地址 `https://github.com/deemoe404/rmcv.git`
+2. Create a Branch
+    - 使用快捷键 **\`Ctrl + Shift + G\`** 或在vscode左边活动栏中找到源代码管理
+    - 导航至栏源代码管理储存库，选择其中的 **\`master\`** 
+    - 选择 **\`Create new branch\`**
+    - 输入分支名称，如 `feature/your-feature-name`，然后创建分支。
+
+3. Commit & Push Your Changes
+    - 打开源代码管理，导航至更改
+    - 选择需要暂存更改的文件
+    - 输入提交信息，例如 "Add feature to allow ..."
+    - 点击 **`提交`** 旁边的更多操作，选择 **`提交和推送`** 完成上传。
+
+4. Create a Pull Request (PR) on GitHub
 
 ### Clion
 
