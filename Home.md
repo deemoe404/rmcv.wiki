@@ -47,6 +47,10 @@ graph LR
 
 本项目无需特殊环境配置，使用 Cmake 直接编译即可。
 
+### Start automatically on boot
+
+Please refer to `Systemd`.
+
 ## Contribution
 
 > 我们对所有有意愿提供帮助的你表示感谢！但目前由于人手不足，我们仅接受来自项目合作者的代码提交或来自外部的 `issues`。
