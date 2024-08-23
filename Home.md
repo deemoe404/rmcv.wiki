@@ -2,6 +2,10 @@
 
 ## Deployment
 
+> **Using [vcpkg](https://github.com/microsoft/vcpkg) for package management is Recommended**
+> 
+> 部署本项目依赖带有 `FFMPEG` 编译的 `OpenCV`。位于仓库根目录的 [vcpkg.json](https://github.com/deemoe404/rmcv/blob/master/vcpkg.json) 文件指明了所有编译本项目所需的依赖，具体实践可参考微软官方提供的详细说明：[vcpkg with CMake](https://learn.microsoft.com/vcpkg/get_started/get-started)。
+
 ## Contribution
 
 > 我们对所有有意愿提供帮助的你表示感谢！但目前由于人手不足，我们仅接受来自项目合作者的代码提交或来自外部的 `issues`。
