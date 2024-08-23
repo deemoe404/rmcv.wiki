@@ -7,7 +7,7 @@
 1. OpenCV
 
 部署本项目依赖带有 `FFMPEG` 编译的 `OpenCV`。位于仓库根目录的 [vcpkg.json](https://github.com/deemoe404/rmcv/blob/master/vcpkg.json) 文件指明了所有编译本项目所需的依赖，具体实践可根据您使用的开发环境参考其官方提供的详细说明，例如：
-- [vcpkg with CMake](https://learn.microsoft.com/vcpkg/get_started/get-started)
+- [Tutorial: Install and use packages with CMake in Visual Studio Code](https://learn.microsoft.com/en-us/vcpkg/get_started/get-started-vscode?pivots=shell-bash)
 - [Vcpkg integration﻿ for Clion](https://www.jetbrains.com/help/clion/package-management.html)
 
 > 当然，采用 `vcpkg` 作为包管理器的主要考量是避免污染系统的包管理器（例如在 macOS 上，使用 `brew` 安装 OpenCV 将会引入大量无用依赖）。若部署环境对这类行为不敏感，通过系统包管理器来安装依赖也是不错的选择。
