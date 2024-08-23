@@ -2,9 +2,19 @@
 
 ## Deployment
 
-> **Using [vcpkg](https://github.com/microsoft/vcpkg) for package management is Recommended**
-> 
-> 部署本项目依赖带有 `FFMPEG` 编译的 `OpenCV`。位于仓库根目录的 [vcpkg.json](https://github.com/deemoe404/rmcv/blob/master/vcpkg.json) 文件指明了所有编译本项目所需的依赖，具体实践可参考微软官方提供的详细说明：[vcpkg with CMake](https://learn.microsoft.com/vcpkg/get_started/get-started)。
+### Getting build dependences
+
+1. OpenCV
+
+部署本项目依赖带有 `FFMPEG` 编译的 `OpenCV`。位于仓库根目录的 [vcpkg.json](https://github.com/deemoe404/rmcv/blob/master/vcpkg.json) 文件指明了所有编译本项目所需的依赖，具体实践可参考微软官方提供的详细说明：[vcpkg with CMake](https://learn.microsoft.com/vcpkg/get_started/get-started)。
+
+2. gxiapi
+
+`gxiapi` 是驱动大恒相机所需的外部库文件，通过运行大恒官方提供的一键部署脚本可以将其添加到 `/usr/lib` 中（Linux）。该一键部署脚本可通过在[大恒图像官网](https://en.daheng-imaging.com/index.php?m=content&c=index&a=lists&catid=59&czxt=9&sylx=21&syxj=44#mmd)选择对应的相机参数进行下载，解压后根据其中包含的 `README` 指引执行安装步骤即可。
+
+本项目中的大恒相机驱动基于 `Galaxy Linux SDK V1.5.2303` 进行开发。
+
+> 由于该自动化脚本并为对头文件做特殊处理，仅仅是将其解压缩到脚本运行目录中，因此 `cmake` 无法自动发现该头文件的路径。为避免在 `CMakeLists.txt` 中包含绝对路径引起的不必要的麻烦，本项目将 `gxiapi` 对应的两个头文件复制在 `hardware/include/daheng` 目录下。
 
 ## Contribution
 
