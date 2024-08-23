@@ -30,15 +30,17 @@
 
 若您为合作者之一，请在提交修改时遵守以下规范：
 
-1. 由于同时对项目做出修改的合作者数量可能不止一位，通过创建分支来将您的修改与其他合作者隔离开来永远不会显得多余。此外，对于每个新创建的分支，请尽可能保证它们的命名唯一。本仓库推荐的命名方式为 **"branch_type/description"**，例如：
-
+1. 在一般情况下，新的分支应该从 `development` 创建而非 `master`，除非该改动在正式比赛期间发生并且需要立即应用。
+2. 由于同时对项目做出修改的合作者数量可能不止一位，通过创建分支来将您的修改与其他合作者隔离开来永远不会显得多余。此外，对于每个新创建的分支，请尽可能保证它们的命名唯一。本仓库推荐的命名方式为 **"branch_type/description"**，例如：
     - 新增功能：**\`feature/end-to-end-model\`**
     - 漏洞修复：**\`fix/#1145\`**
     - 文档调整：**\`docs/short-description\`**
 
-2. 新的分支应该从 `development` 创建，而非 `master`。
+在您准备好提交代码更改后，一个可供参考的步骤如下。
 
-在您准备好提交你的代码更改后，一个可供参考的步骤如下：
+> 关于在 VS Code 和 CLion 中 `git` 集成的详细说明，请参阅它们相对应的官方文档：
+> - [Introduction to Git in VS Code](https://code.visualstudio.com/docs/sourcecontrol/overview)
+> - [clion/using-git-integration](https://www.jetbrains.com/help/clion/using-git-integration.html)
 
 ### `git` Bash
 
@@ -105,7 +107,3 @@ git push origin feature/your-feature-name
    - 确认推送的分支，然后点击 **`Push`** 按钮将更改推送到远程仓库。
 
 4. Create a Pull Request (PR) on GitHub
-
-> 关于在 Visual Studio Code 和 CLion 中的 `git` 集成的详细说明，请参阅它们相对应的官方文档：
-> - [Introduction to Git in VS Code](https://code.visualstudio.com/docs/sourcecontrol/overview)
-> - [clion/using-git-integration](https://www.jetbrains.com/help/clion/using-git-integration.html)
