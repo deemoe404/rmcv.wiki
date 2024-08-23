@@ -1,5 +1,28 @@
 ## Project Architecture
 
+出于对不同功能模块单独测试的需要，开发过程中通常会涉及到多个可执行文件的管理。因此，本项目分为两部分：
+
+- 第一个部份由根目录下的 `CMakelists.txt` 管理，其负责两个 `lib` 的生成，分别为 `rmcv` 和 `rmcv_hardware`。其中 `rmcv` 不包含任何与平台或硬件相关的代码（例如非 Unix 标准的宏定义、仅支持 Linux 平台的相机驱动等等），以方便在其他操作系统上对项目的其他部份进行编译。
+- 第二个部份由 `\executable` 目录下的 `CMakelists.txt` 管理，其负责定义所有的可执行文件。
+
+```mermaid
+graph LR
+    subgraph Part1["\CMakelists.txt"]
+        lib_rmcv[rmcv]
+        lib_rmcv_hardware[rmcv_hardware]
+    end
+
+    subgraph Part2["executable\CMakelists.txt"]
+        executables[Executables]
+    end
+
+    3rd_party_libs[3rd Party Libs]
+
+    lib_rmcv --> executables
+    lib_rmcv_hardware --> executables
+    3rd_party_libs --> executables
+```
+
 ## Deployment
 
 ### Getting build dependences
@@ -45,26 +68,17 @@
 ### `git` Bash
 
 1. Clone the Repository
-
-```bash
+bash
 git clone https://github.com/deemoe404/rmcv.git
-```
-
 2. Create a Branch
-
-```bash
+bash
 git checkout -b feature/your-feature-name
-```
-
 3. Commit & Push Your Changes
-
-```bash
+bash
 git add .
 git commit -m "Add feature to allow ..."
 
 git push origin feature/your-feature-name
-```
-
 4. Create a Pull Request (PR) on GitHub
 
 ### VS Code
