@@ -45,7 +45,7 @@ graph LR
 
 ### Building the Project
 
-
+本项目无需特殊环境配置，使用 Cmake 直接编译即可。
 
 ## Contribution
 
