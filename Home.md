@@ -49,14 +49,14 @@ graph LR
 
 > 我们对所有有意愿提供帮助的你表示感谢！但目前由于人手不足，我们仅接受来自项目合作者的代码提交或来自外部的 `issues`。
 
-若您为合作者之一，请在提交修改时遵守以下规范（参考自[A successful Git branching model](https://nvie.com/posts/a-successful-git-branching-model/)）：
+若您为合作者之一，请在提交修改时遵守以下规范（分支规则参考自[A successful Git branching model](https://nvie.com/posts/a-successful-git-branching-model/)）：
 
 1. 由于同时对项目做出修改的合作者数量可能不止一位，通过创建分支来将您的修改与其他合作者隔离开来永远不会显得多余。此外，对于每个新创建的分支，请尽可能保证它们的命名唯一。本仓库推荐的命名方式为 **"branch_type/description"**，例如：
     - 新增功能：**\`feature/end-to-end-model\`**
     - 漏洞修复：**\`fix/#1145\`**
     - 文档调整：**\`docs/short-description\`**
 2. 在一般情况下，新的分支应该从 `development` 创建而非 `master`，除非该改动在正式比赛期间发生并且需要立即应用。
-3. 对 `lib` 部份的修改应确保其注释部份遵循 [Doxygen](https://www.doxygen.nl) 格式。
+3. 对代码所做的修改应确保其注释部份遵循 [Doxygen](https://www.doxygen.nl) 格式。
 
 ```mermaid
 gitGraph
