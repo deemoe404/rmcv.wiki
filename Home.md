@@ -23,6 +23,8 @@ graph LR
     3rd_party_libs --> executables
 ```
 
+关于 `lib` 部份的代码说明会以 `Doxygen` 格式写在注释中，不定期编译到 [GitHub Pages](https://deemoe404.github.io/rmcv/) 中。而可执行文件的代码说明则包含在相应源文件的注释中。
+
 ## Deployment
 
 ### Getting build dependences
