@@ -56,6 +56,7 @@ graph LR
     - 漏洞修复：**\`fix/#1145\`**
     - 文档调整：**\`docs/short-description\`**
 2. 在一般情况下，新的分支应该从 `development` 创建而非 `master`，除非该改动在正式比赛期间发生并且需要立即应用。
+3. 对 `lib` 部份的修改应确保其注释部份遵循 [Doxygen](https://www.doxygen.nl) 格式。
 
 ```mermaid
 gitGraph
