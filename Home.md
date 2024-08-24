@@ -55,6 +55,38 @@ graph LR
     - 文档调整：**\`docs/short-description\`**
 2. 在一般情况下，新的分支应该从 `development` 创建而非 `master`，除非该改动在正式比赛期间发生并且需要立即应用。
 
+```mermaid
+gitGraph
+   commit
+   branch develop
+   checkout develop
+   branch feature/end-to-end-model
+   checkout feature/end-to-end-model
+   commit
+   commit
+   commit
+   commit
+   checkout develop
+   merge feature/end-to-end-model
+   checkout main
+   branch hotfix/endless-loop-cam-faile
+   checkout hotfix/endless-loop-cam-faile
+   commit
+   commit
+   checkout main
+   merge hotfix/endless-loop-cam-faile
+   checkout develop
+   merge main
+   branch feature/anti-missile
+   checkout feature/anti-missile
+   commit
+   commit
+   commit
+   commit
+   checkout main
+   merge feature/anti-missile
+```
+
 在您准备好提交代码更改后，一个可供参考的步骤如下。
 
 > 关于在 VS Code 和 CLion 中 `git` 集成的详细说明，请参阅它们相对应的官方文档：
