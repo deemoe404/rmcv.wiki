@@ -2,17 +2,17 @@
 
 出于对不同功能模块单独测试的需要，开发过程中通常会涉及到多个可执行文件的管理。因此，本项目分为两部分：
 
-- 第一个部份由根目录下的 `CMakelists.txt` 管理，其负责两个 `lib` 的生成，分别为 `rmcv` 和 `rmcv_hardware`。其中 `rmcv` 不包含任何与平台或硬件相关的代码（例如非 Unix 标准的串口波特率宏定义、仅支持 Linux 平台的相机驱动等等），以方便在任意操作系统上对项目的其他部份进行编译。
-- 第二个部份由 `\executable` 目录下的 `CMakelists.txt` 管理，其负责定义所有的可执行文件。
+- `lib` 部份由根目录下的 `CMakelists.txt` 管理，其负责两个 `lib` 的生成，分别为 `rmcv` 和 `rmcv_hardware`。其中 `rmcv` 不包含任何与平台或硬件相关的代码（例如非 Unix 标准的串口波特率宏定义、仅支持 Linux 平台的相机驱动等等），以方便在任意操作系统上对项目的其他部份进行编译。
+- 'execs' 部份由 `\executable` 目录下的 `CMakelists.txt` 管理，其负责定义所有的可执行文件。
 
 ```mermaid
 graph LR
-    subgraph Part1["\CMakelists.txt"]
+    subgraph Part1["lib - \CMakelists.txt"]
         lib_rmcv[rmcv]
         lib_rmcv_hardware[rmcv_hardware]
     end
 
-    subgraph Part2["executable\CMakelists.txt"]
+    subgraph Part2["execs - executable\CMakelists.txt"]
         executables[Executables]
     end
 
@@ -23,7 +23,7 @@ graph LR
     3rd_party_libs --> executables
 ```
 
-关于 `lib` 部份的代码说明会以 `Doxygen` 格式写在注释中，不定期编译到 [GitHub Pages](https://deemoe404.github.io/rmcv/) 中。而可执行文件的代码说明则包含在相应源文件的注释中。
+关于 `lib` 部份的代码说明会以 [Doxygen](https://www.doxygen.nl) 格式写在注释中，不定期编译到 [GitHub Pages](https://deemoe404.github.io/rmcv/) 中。而可执行文件的代码说明则包含在相应源文件的注释中。
 
 ## Deployment
 
