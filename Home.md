@@ -43,14 +43,6 @@ graph LR
 
 > 由于该自动化脚本并为对头文件做特殊处理，仅仅是将其解压缩到脚本运行目录中，因此 `cmake` 无法自动发现该头文件的路径。为避免在 `CMakeLists.txt` 中包含绝对路径引起的不必要的麻烦，本项目将 `gxiapi` 对应的两个头文件复制在 `hardware/include/daheng` 目录下。
 
-### Building the Project
-
-本项目无需特殊环境配置，使用 Cmake 直接编译即可。
-
-### Start automatically on boot
-
-Please refer to `Systemd`.
-
 ## Contribution
 
 > 我们对所有有意愿提供帮助的你表示感谢！但目前由于人手不足，我们仅接受来自项目合作者的代码提交或来自外部的 `issues`。
@@ -72,17 +64,20 @@ Please refer to `Systemd`.
 ### `git` Bash
 
 1. Clone the Repository
-bash
+```bash
 git clone https://github.com/deemoe404/rmcv.git
+```
 2. Create a Branch
-bash
+```bash
 git checkout -b feature/your-feature-name
+```
 3. Commit & Push Your Changes
-bash
+```bash
 git add .
 git commit -m "Add feature to allow ..."
 
 git push origin feature/your-feature-name
+```
 4. Create a Pull Request (PR) on GitHub
 
 ### VS Code
