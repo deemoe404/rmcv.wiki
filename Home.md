@@ -67,6 +67,8 @@ gitGraph
    checkout feature/end-to-end-model
    commit
    commit
+   checkout develop
+   branch feature/anti-missile
    commit
    commit
    checkout develop
@@ -79,15 +81,16 @@ gitGraph
    checkout main
    merge hotfix/endless-loop-cam-faile
    checkout develop
-   merge main
-   branch feature/anti-missile
+   merge hotfix/endless-loop-cam-faile
    checkout feature/anti-missile
    commit
    commit
    commit
    commit
-   checkout main
+   checkout develop
    merge feature/anti-missile
+   checkout main
+   merge develop
 ```
 
 在您准备好提交代码更改后，一个可供参考的步骤如下。
