@@ -57,7 +57,8 @@ graph LR;
      ```C++
      if (armours.empty()) {
          if (lostTick == -1) {
-             lostTick = cv::getTickCount();//put new value for first losing time and "lostTick" was not equals -1 anymore
+             lostTick = cv::getTickCount();
+             //put new value for first losing time and "lostTick" was not equals -1 anymore
          } else {
              // If target lost for a few time and more thn 0.07 seconds
              if ((double) (cv::getTickCount() - lostTick) / cv::getTickFrequency() > 0.07) {
