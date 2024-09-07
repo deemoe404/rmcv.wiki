@@ -53,7 +53,24 @@ graph LR;
 - 前端
     1. 目标检测：从画面中提取出特定目标，常用的方法诸如特征提取、模板匹配、目标检测等等；
     2. 坐标变换：目标检测得到该目标在图像上的位置，该位置会随着相机姿态变化发生改变，因此需要将该坐标映射到某个稳定的参考系内；
-
+    3. 两者衔接：通过定义一个向量std::vector<rm::Armour> armours储存目标，
+     ```C++
+     if (armours.empty()) {
+         if (lostTick == -1) {
+             lostTick = cv::getTickCount();//put new value for first losing time and "lostTick" was not equals -1 anymore
+         } else {
+             // If target lost for a few time and more thn 0.07 seconds
+             if ((double) (cv::getTickCount() - lostTick) / cv::getTickFrequency() > 0.07) {
+                 roi = queue<PPdet::BoxInfo>();
+                 lostTick = -1;
+             }
+         }
+     }
+     else{
+         // To get the target position
+     }
+     ```
+       这样，即可以在目标丢失时进行一下补帧或更新处理，也可以避免程序无法找到目标解算而卡死
 - 后端
     1. 运动观测&预测：推测目标在特定时间后（通常为子弹飞行时间）的位置以提高射击精度；
     2. 目标选择：在检测到的多个目标中选择一个最合适的击打目标；
